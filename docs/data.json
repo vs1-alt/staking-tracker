@@ -1,60 +1,5 @@
 [
   {
-    "date": "2026-09-08",
-    "rates": {
-      "Binance": {
-        "USDT": null,
-        "USDC": null,
-        "FDUSD": null
-      },
-      "Kraken": {
-        "USDT": null,
-        "USDC": null,
-        "FDUSD": null
-      },
-      "KuCoin": {
-        "USDT": null,
-        "USDC": null,
-        "FDUSD": null
-      },
-      "Bybit": {
-        "USDT": null,
-        "USDC": null,
-        "FDUSD": null
-      },
-      "OKX": {
-        "USDT": null,
-        "USDC": null,
-        "FDUSD": null
-      },
-      "Coinbase": {
-        "USDT": 3.9,
-        "USDC": 5.9,
-        "FDUSD": 1.81
-      },
-      "Gate.io": {
-        "USDT": 3.38,
-        "USDC": 7.4,
-        "FDUSD": 1.27
-      },
-      "Bitfinex": {
-        "USDT": 6.4,
-        "USDC": 2.31,
-        "FDUSD": 1.06
-      },
-      "Huobi": {
-        "USDT": 7.79,
-        "USDC": 6.87,
-        "FDUSD": 2.96
-      },
-      "Crypto.com": {
-        "USDT": 4.77,
-        "USDC": 7.32,
-        "FDUSD": 2.82
-      }
-    }
-  },
-  {
     "date": "2026-09-09",
     "rates": {
       "Binance": {
@@ -4946,6 +4891,61 @@
         "USDT": 4.27,
         "USDC": 3.5,
         "FDUSD": 4.97
+      }
+    }
+  },
+  {
+    "date": "2026-12-08",
+    "rates": {
+      "Binance": {
+        "USDT": null,
+        "USDC": null,
+        "FDUSD": null
+      },
+      "Kraken": {
+        "USDT": null,
+        "USDC": null,
+        "FDUSD": null
+      },
+      "KuCoin": {
+        "USDT": null,
+        "USDC": null,
+        "FDUSD": null
+      },
+      "Bybit": {
+        "USDT": null,
+        "USDC": null,
+        "FDUSD": null
+      },
+      "OKX": {
+        "USDT": null,
+        "USDC": null,
+        "FDUSD": null
+      },
+      "Coinbase": {
+        "USDT": 3.69,
+        "USDC": 2.55,
+        "FDUSD": 3.13
+      },
+      "Gate.io": {
+        "USDT": 2.28,
+        "USDC": 2.42,
+        "FDUSD": 2.67
+      },
+      "Bitfinex": {
+        "USDT": 2.48,
+        "USDC": 4.45,
+        "FDUSD": 2.16
+      },
+      "Huobi": {
+        "USDT": 5.76,
+        "USDC": 7.88,
+        "FDUSD": 1.29
+      },
+      "Crypto.com": {
+        "USDT": 2.73,
+        "USDC": 7.22,
+        "FDUSD": 4.16
       }
     }
   }
