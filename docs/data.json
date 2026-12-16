@@ -4923,29 +4923,29 @@
         "FDUSD": null
       },
       "Coinbase": {
-        "USDT": 5.21,
-        "USDC": 6.97,
-        "FDUSD": 2.16
+        "USDT": 4.25,
+        "USDC": 3.2,
+        "FDUSD": 1.9
       },
       "Gate.io": {
-        "USDT": 3.17,
-        "USDC": 2.46,
-        "FDUSD": 1.94
+        "USDT": 4.05,
+        "USDC": 6.73,
+        "FDUSD": 2.55
       },
       "Bitfinex": {
-        "USDT": 7.04,
-        "USDC": 7.12,
-        "FDUSD": 2.85
+        "USDT": 2.02,
+        "USDC": 2.26,
+        "FDUSD": 1.11
       },
       "Huobi": {
-        "USDT": 2.25,
-        "USDC": 2.8,
-        "FDUSD": 4.3
+        "USDT": 6.65,
+        "USDC": 7.54,
+        "FDUSD": 2.57
       },
       "Crypto.com": {
-        "USDT": 4.67,
-        "USDC": 7.62,
-        "FDUSD": 1.14
+        "USDT": 4.17,
+        "USDC": 4.9,
+        "FDUSD": 3.46
       }
     }
   }
